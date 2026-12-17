@@ -1,4 +1,31 @@
-[![RAG LLCT · Python · ChromaDB · PySide6](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/RAG_LLCT.svg)](https://github.com/trananhhai2006)
+[![TAH · RAG for Course Materials · Generative AI](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/assets/banners/RAG_LLCT-v3.svg)](https://github.com/trananhhai2006)
+
+## RAG for Course Materials · Desktop prototype
+
+Retrieve course passages for study questions. **Retrieval and quiz workflows.**
+
+### Problem and objective
+
+Help students trace an answer back to the course passages used to generate it.
+
+| Project overview | Implementation |
+| --- | --- |
+| Dataset and inputs | Course documents and a locally indexed collection of text chunks. |
+| Method and architecture | Parse and split documents → embed chunks → retrieve relevant passages → build the model prompt → display the response. |
+| Technology stack | PySide6 · ChromaDB · Gemini |
+| Repository structure | [app/rag](app/rag) · [app/services](app/services) · [app/main.py](app/main.py) |
+
+### Installation and usage
+
+Install `requirements.txt` with pip, configure a provider locally as in §10 and launch `python -m app.main` from the repository root.
+
+### Experimental results, limitations and next steps
+
+The documented audit did not verify live provider calls. Evaluate answer grounding and retrieval recall on a reviewed question set.
+
+**Author and project context** · [Tran Anh Hai](https://github.com/trananhhai2006) · Generative AI. See the original Vietnamese documentation below for scope and credits.
+
+---
 
 # RAG LLCT
 
