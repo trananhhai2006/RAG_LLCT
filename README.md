@@ -1,4 +1,12 @@
+[![RAG LLCT · Python · ChromaDB · PySide6](https://raw.githubusercontent.com/trananhhai2006/trananhhai2006/main/portfolio/RAG_LLCT.svg)](https://github.com/trananhhai2006)
+
 # RAG LLCT
+
+| Tổng quan | RAG LLCT |
+| --- | --- |
+| Kiến trúc | Ứng dụng desktop truy xuất đoạn tài liệu liên quan trong ChromaDB để hỗ trợ hỏi đáp và ôn tập lý luận chính trị. |
+| Kết quả thực nghiệm | Mục 13–16 mô tả kiểm thử, lỗi và giới hạn của bản khảo sát. |
+| Bắt đầu | Sau khi thiết lập môi trường và API key theo mục 9–10, chạy `python -m app.main` từ thư mục gốc. |
 
 Phần mềm trợ lý học tập tích hợp RAG (Retrieval-Augmented Generation), hỗ trợ tra cứu và luyện tập các môn Lý luận chính trị cho sinh viên Phân hiệu Trường Đại học Thủy Lợi.
 
